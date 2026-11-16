@@ -1,1 +1,21 @@
 /* Add CSS Styling */
+
+#id1 {
+    color: rgb(161, 218, 215);
+  font-size: 36px;
+}
+
+#id2 {
+ background-color: rgb(168, 243, 158);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.para {
+    background-color: rgb(243, 172, 172);
+  font-family: "Verdana", "dejavu sans", sans-serif;
+}
+
+.graph {
+   font-size: 24px;
+}
